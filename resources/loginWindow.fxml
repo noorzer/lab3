@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.windowSetup"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="350"
+      prefHeight="240"
+      style="-fx-background-color: white; -fx-padding: 20;">
+
+    <TextField fx:id="usernameField"
+               promptText="Username"
+               prefWidth="250" />
+
+    <PasswordField fx:id="passwordField"
+                   promptText="Password"
+                   prefWidth="250" />
+
+    <Label fx:id="errorLabel"
+           textFill="RED"
+           prefWidth="250"
+           wrapText="true"
+           alignment="CENTER"/>
+
+    <Button text="Login"
+            prefWidth="90"
+            onAction="#handleLogin"/>
+
+</VBox>
